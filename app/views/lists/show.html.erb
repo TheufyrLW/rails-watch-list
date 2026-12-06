@@ -1,0 +1,10 @@
+<div class="container py-4">
+  <%= render "shared/navlink", link_url: lists_path, link_name: "Retour", message: "Revenir aux listes" %>
+  <h1><%= @list.name %></h1>
+  <%= link_to list_path(@list),
+              class: "link-to",
+	            data: {turbo_method: :delete, turbo_confirm: "Vous confirmez l'effacement ?"} do %>
+    <i class="fa-regular fa-circle-xmark color-yellow"></i>
+    Supprimer cette liste
+  <% end %>
+</div>

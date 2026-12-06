@@ -1,0 +1,9 @@
+<div class="container py-4">
+  <h1>My lists</h1>
+  <%= link_to "Créer une nouvelle liste", new_list_path, class: "link-to" %>
+  <ul>
+    <% @lists.each do |list| %>
+    <li><%= link_to list.name, list_path(list), class: "link-to" %></li>
+    <% end %>
+  </ul>
+</div>

@@ -1,0 +1,24 @@
+.color-white {
+  color: #ffedd6;
+}
+.color-yellow {
+  color: $yellow;
+}
+.hero-bg {
+  background:
+    radial-gradient(ellipse at 10% 70%, $hero-bg02 0%, transparent 50%),
+    radial-gradient(ellipse at 90% 10%, $hero-bg03 0%, transparent 50%),
+    $hero-bg03;
+  background-size: cover;
+  width: 100dvw;
+  height: 100dvh;
+}
+.link-to, .list-group-item-action.link-to {
+  text-decoration: none;
+  color: $yellow;
+  transition: color .2s ease;
+  &:hover,
+  &:focus {
+    color: $orange;
+  }
+}

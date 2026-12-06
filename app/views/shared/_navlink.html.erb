@@ -1,0 +1,11 @@
+<div class="my-2">
+  <%= link_to link_url, class: "link-to" do %>
+    <div class="d-flex align-items-start gap-2" my-2">
+      <i class="fa-solid fa-circle-arrow-left align-self-center color-yellow" style="font-size: 2rem;"></i>
+      <div class="flex-grow-1">
+        <div class="color-yellow"><%= link_name %></div>
+        <div><%= message %></div>
+      </div>
+    </div>
+  <% end %>
+</div>

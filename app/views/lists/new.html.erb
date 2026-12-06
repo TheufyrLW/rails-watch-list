@@ -1,0 +1,12 @@
+<div class="container py-4">
+  <%= render "shared/navlink", link_url: lists_path, link_name: "Retour", message: "Revenir aux listes" %>
+  <%= simple_form_for(@list) do |f| %>
+    <%= f.label :name,
+                label: "Nom",
+                required: true,
+                autofocus: true %>
+    <%= f.text_field :name %>
+
+    <%= f.submit "Créer" %>
+  <% end %>
+</div>

@@ -1,0 +1,19 @@
+fr:
+  simple_form:
+    "yes": "Oui"
+    "no": "Non"
+    required:
+      text: "obligatoire"
+      mark: "*"
+    error_notification:
+      default_message: "Veuillez corriger les erreurs suivantes :"
+    hints:
+      defaults: {}
+    labels:
+      defaults: {}
+    placeholders:
+      defaults: {}
+    include_blanks:
+      defaults: "Veuillez choisir"
+    prompts:
+      defaults: "Veuillez choisir"

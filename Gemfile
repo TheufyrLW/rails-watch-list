@@ -12,6 +12,7 @@ gem "bootstrap", "~> 5.3"
 gem "autoprefixer-rails"
 gem "font-awesome-sass", "~> 6.1"
 gem "simple_form"
+gem "rails-i18n", "~> 8.1.0"
 
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.1"
